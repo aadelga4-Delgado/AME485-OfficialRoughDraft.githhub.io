@@ -1,0 +1,1553 @@
+*
+
+
+
+
+
+body {
+   background-color: #f2e8d5;
+}
+
+
+
+
+
+/* index.html - cascade Section */
+
+
+/* (index.html) */
+/* (explore.html) */
+/* (blog.html) */
+/* (fashion.html) - Secondary */
+/* (community.html) */
+/* (magazine.html) */
+/* (joinus.html) */
+
+
+/* index.html's header */
+/* explore.html's header */
+/* blog.html's header */
+/* fashion.html (Secondary)'s header */
+/* community.html's header */
+/* magazine.html's header */
+/* joinus.html's header */
+header {
+   background-color: #f2e8d5;
+   width: 200px;
+   height: 200px;
+}
+
+/* index.html's header's Eclectric Logo (Image) */
+/* explore.html's header's Eclectric Logo (Image) */
+/* blog.html's header's Eclectric Logo (Image) */
+/* fashion.html (Secondary)'s Eclectric Logo (Image) */
+/* community.html's header's Eclectric Logo (Image) */
+/* magazine.html's header's Eclectric Logo (Image) */
+/* joinus.html's header's Eclectric Logo (Image) */
+#EclecticLogoimg {
+   width: 400px;
+   height: 200px;
+   margin-left: 50px;
+}
+
+/* index.html's header's Main Links */
+/* explore.html's header's Main Links */
+/* blog.html's header's Main Links */
+/* fashion.html (Secondary)'s Main Links */
+/* community.html's header's Main Links */
+/* magazine.html's header's Main Links */
+/* joinus.html's header's Main Links */
+#MainLinks {
+   list-style-type: none;
+   display: flex;
+   gap: 80px;
+   text-align: center;
+   font-family: Arial, Helvetica, sans-serif;
+   font-weight: bold;
+   font-size: x-large;
+   margin-left: 545px;
+   margin-top: -100px;
+}
+
+/* index.html's header's Main Links (nav) */
+/* explore.html's header's Main Links (nav) */
+/* blog.html's header's Main Links (nav) */
+/* fashion.html (Secondary)'s Main Links (nav) */
+/* community.html's header's Main Links (nav) */
+/* magazine.html's header's Main Links (nav) */
+/* joinus.html's header's Main Links (nav) */
+ #MainLinks > li > a {
+   text-decoration: none;
+   color: #352a24;
+}
+
+/* index.html's header's Top Line (Shape) */
+.TopLineShape {
+   background-color: #606449;
+   width: 1442px;
+   height: 50px;
+   margin-left: -10px;
+}
+
+/* index.html's header's Hero (Image) */
+/* explore.html's header's Hero (Image) */
+/* blog.html's header's Hero (Image) */
+/* community.html's header's Hero (Image) */
+/* magazine.html's header's Hero (Image) */
+/* joinus.html's header's Hero (Image) */
+#heroimg {
+   width: 1442px;
+   height: 450px;
+   margin-left: -10px;
+   opacity: 0.5;
+}
+
+/* index.html's header's Bottom Line (Shape) */
+.TopBottomShape {
+   background-color: #606449;
+   width: 1442px;
+   height: 50px;
+   margin-left: -10px;
+}
+
+
+/* index.html's main's Eclectic Purpose (Image) 1 */
+#OurPurposeExampleimg1 {
+   width: 400px;
+   height: 300px;
+   margin-left: 75px;
+   margin-top: 50px;
+}
+
+/* index.html's main's Eclectic Purpose (Image) 2 */
+#OurPurposeExampleimg2 {
+   width: 350px;
+   height: 250px;
+   margin-left: -75px;
+   margin-bottom: -110px;
+}
+
+/* index.html's main's Eclectic Purpose (Image) 3 */
+#OurPurposeExampleimg3 {
+   width: 300px;
+   height: 200px;
+   margin-left: -625px;
+   margin-bottom: -240px;
+}
+
+/* index.html's main's Purpose Content */
+.OurPurposeContent {
+   text-align: right;
+   font-family: 'Times New Roman', Times, serif;
+   font-weight: bold;
+   color: #352a24;
+   font-size: xxx-large;
+   margin-right: 192px;
+   margin-top: -225px;
+}
+
+/* index.html's main's Purpose Description */
+.OurPurposeDescription {
+   list-style-type: none;
+   display: grid;
+   gap: 25px;
+   text-align: right;
+   font-family: Arial, Helvetica, sans-serif;
+   font-weight: bold;
+   color: #352a24;
+   font-size: medium;
+   margin-right: 112px;
+   margin-bottom: -225px;
+}
+
+/* index.html's main's Team Content */
+.TheTeamContent {
+   text-align: right;
+   font-family: 'Times New Roman', Times, serif;
+   font-weight: bold;
+   color: #352a24;
+   font-size: xxx-large;
+   margin-right: 875px;
+   margin-top: 550px;
+}
+
+/* index.html's main's Team Description 1 */
+.TheTeamDescription1 {
+   list-style-type: none;
+   display: grid;
+   gap: 25px;
+   text-align: right;
+   font-family: Arial, Helvetica, sans-serif;
+   font-weight: bold;
+   color: #352a24;
+   font-size: medium;
+   margin-right: 745px;
+   margin-bottom: -225px;
+}
+
+/* index.html's main's Eclectic Team (Image) */
+#TheTeamExampleimg {
+   width: 400px;
+   height: 300px;
+   margin-left: 860px;
+   margin-top: -63px;
+}
+
+/* index.html's main's Team Description 2 */
+.TheTeamDescription2 {
+   list-style-type: none;
+   display: grid;
+   gap: 25px;
+   text-align: right;
+   font-family: Arial, Helvetica, sans-serif;
+   font-weight: bold;
+   color: #352a24;
+   font-size: medium;
+   margin-right: 149px;
+   margin-bottom: -825px;
+}
+
+/* index.html's main's Spotlight Artist Content */
+.SpotlightArtistContent {
+   text-align: right;
+   font-family: 'Times New Roman', Times, serif;
+   font-weight: bold;
+   color: #352a24;
+   font-size: xxx-large;
+   margin-right: 792px;
+   margin-top: 1000px;
+}
+
+/* index.html's main's Spolight Artist Example 1 (Image) */
+#SpotlightArtistExample1img {
+   width: 500px;
+   height: 400px;
+   margin-left: 820px;
+   margin-top: -85px;
+}
+
+/* index.html's main's Artist Description 1 */
+.SpotlightArtistDescription1 {
+   list-style-type: none;
+   display: grid;
+   gap: 25px;
+   text-align: right;
+   font-family: Arial, Helvetica, sans-serif;
+   font-weight: bold;
+   color: #352a24;
+   font-size: medium;
+   margin-right: 118px;
+   margin-top: 35px;
+}
+
+/* index.html's main's Spolight Artist Example 2 (Image) */
+#SpotlightArtistExample2img {
+   width: 400px;
+   height: 300px;
+   position: absolute;
+   margin-left: 252px;
+   margin-top: -385px;
+}
+
+/* index.html's main's Artist Description 2 */
+.SpotlightArtistDescription2 {
+   list-style-type: none;
+   display: grid;
+   gap: 25px;
+   text-align: right;
+   font-family: Arial, Helvetica, sans-serif;
+   font-weight: bold;
+   color: #352a24;
+   font-size: medium;
+   margin-right: 735px;
+   margin-top: -33px;
+}
+
+/* index.html's footer's (Image + Shape) */
+/* explore.html's footer's (Image + Shape) */
+/* blog.html's footer's (Image + Shape) */
+/* community.html's footer's (Image + Shape) */
+/* magazine.html's footer's Hero (Image + Shape) */
+/* joinus.html's footer's Hero (Image + Shape) */
+#footerCascadePrimaryimg {
+   width: 1442px;
+   height: 700px;
+   margin-left: -10px;
+   opacity: 0.25;
+}
+
+/* index.html's footer's Content */
+/* explore.html's footer's Content */
+/* blog.html's footer's Content */
+/* community.html's footer's Content */
+/* magazine.html's footer's Content */
+/* joinus.html's footer's Content */
+.footerContentPrimary {
+   text-align: center;
+   font-family: Arial, Helvetica, sans-serif;
+   font-weight: bold;
+   color: #8b573a;
+   font-size: xx-large;
+   position: absolute;
+   margin-top: -450px;
+   margin-left: 620px;
+}
+
+/* index.html's footer's Submit Link */
+/* explore.html's footer's Submit Link */
+/* blog.html's footer's Submit Link */
+/* community.html's footer's Submit Link */
+/* magazine.html's footer's Sumbit Link */
+/* joinus.html's footer's Sumbit Link */
+#SubmitPageButtonPrimary {
+   background-color: #352a24;
+   border: 20px solid #352a24;
+   text-align: center;
+   font-family: Arial, Helvetica, sans-serif;
+   font-weight: bold;
+   text-decoration: none;
+   color: #8b573a;
+   font-size: large;
+   position: absolute;
+   margin-top: -300px;
+   margin-left: 650px;
+}
+
+/* index.html's footer's Description */
+/* explore.html's footer's Description */
+/* blog.html's footer's Description */
+/* community.html's footer's Description */
+/* magazine.html's footer's Description */
+/* joinus.html's footer's Description */
+.footerUnderlinePrimary {
+   list-style-type: none;
+   display: grid;
+   gap: 25px;
+   text-align: right;
+   font-family: Arial, Helvetica, sans-serif;
+   font-weight: bold;
+   color: #8b573a;
+   font-size: medium;
+   position: absolute;
+   margin-left: 44px;
+   margin-top: -200px;
+}
+
+/* index.html's footer's Links */
+/* explore.html's footer's Links */
+/* blog.html's footer's Links */
+/* community.html's footer's Links */
+/* magazine.html's footer's Links */
+/* joinus.html's footer's Links */
+#footerLinksPrimary {
+   list-style-type: none;
+   display: flex;
+   gap: 180px;
+   text-align: center;
+   font-family: Arial, Helvetica, sans-serif;
+   font-weight: bold;
+   font-size: large;
+   margin-left: 685px;
+   margin-top: -170px;
+}
+/* index.html's footer's Links (nav) */
+/* explore.html's footer's Links (nav) */
+/* blog.html's footer's Links (nav) */
+/* community.html's footer's Links (nav) */
+/* magazine.html's footer's Links (nav) */
+/* joinus.html's footer's Links (nav) */
+#footerLinksPrimary > li > a {
+   text-decoration: none;
+   color: #8b573a;
+}
+
+/* index.html's footer's Copyright */
+/* explore.html's footer's Copyright */
+/* blog.html's footer's Copyright */
+/* community.html's footer's Copyright */
+/* magazine.html's footer's Copyright */
+/* joinus.html's footer's Copyright */
+.EclecticCopyrightPrimary {
+   text-align: center;
+   font-family: Arial, Helvetica, sans-serif;
+   font-weight: bold;
+   color: #8b573a;
+   font-size: medium;
+   position: absolute;
+   margin-top: 100px;
+   margin-left: 50px;
+}
+
+/* index.html's footer's Back to Top Button */
+/* explore.html's footer's Back to Top Button */
+/* blog.html's footer's Back to Top Button */
+/* community.html's footer's Back to Top Button */
+/* magazine.html's footer's Back to Top Button */
+/* joinus.html's footer's Back to Top Button */
+#BacktoTopButtonPrimary {
+   background-color: #352a24;
+   border-radius: 50%;
+   width: 40px;
+   height: 40px;
+   text-align: center;
+   font-family: Arial, Helvetica, sans-serif;
+   font-weight: bold;
+   text-decoration: none;
+   color: #8b573a;
+   font-size: small;
+   position: absolute;
+   padding-right: 15px;
+   padding-left: 15px;
+   padding-top: 15px;
+   padding-bottom: 15px;
+   margin-top: 50px;
+   margin-left: 1300px;
+}
+
+
+/*  (explore.html) - cascade Section */
+
+
+/* explore.html's imghero's Explore Context */
+.ExploreContent {
+   text-align: center;
+   font-family: 'Times New Roman', Times, serif;
+   font-weight: bold;
+   color: #606449;
+   font-size: xx-large;
+   position: absolute;
+   margin-top: -75px;
+   margin-left: 50px;
+}
+
+/* explore.html's main's Fashion Section */
+.FashionSectionPrimary {
+   background-color: #f2e8d5;
+   width: 1442px;
+   height: 950px;
+}
+
+/* explore.html's main's Fashion Content */
+.FashionContentPrimary {
+   text-align: center;
+   font-family: 'Times New Roman', Times, serif;
+   font-weight: bold;
+   color: #352a24;
+   font-size: xx-large;
+   position: absolute;
+   margin-top: 75px;
+   margin-left: 100px;
+}
+
+/* explore.html's main's Small Example (Image) */
+#SmallImageExamplePrimaryimg {
+   width: 300px;
+   height: 200px;
+   margin-top: 200px;
+   margin-left: 100px;
+}
+
+/* explore.html's main's Fashion White Square */
+.FashionWhiteSquarePrimary {
+   background-color: #ffffff;
+   width: 500px;
+   height: 200px;
+   position: absolute;
+   margin-left: 475px;
+   margin-top: -200px;
+   padding-right: 10px;
+}
+
+/* explore.html's main's Fashion Description */
+#FashionDescriptionPrimary {
+   list-style-type: none;
+   display: grid;
+   gap: 20px;
+   text-align: right;
+   font-family: Arial, Helvetica, sans-serif;
+   font-weight: bold;
+   color: #352a24;
+   font-size: medium;
+}
+
+/* explore.html's main's Fashion Description Line's Button */
+#FashionDescriptionButtonPrimary > a {
+   text-align: left;
+   font-family: Arial, Helvetica, sans-serif;
+   font-weight: bold;
+   font-size: medium;
+   text-decoration: none;
+   color: #352a24;
+   font-size: medium;
+   position: absolute;
+   margin-left: 0px;
+   margin-top: 25px;
+}
+
+/* explore.html's main's Flat Example (Image) */
+#FlatImageExamplePrimaryimg {
+   width: 350px;
+   height: 550px;
+   position: absolute;
+   margin-top: 185px;
+   margin-left: 650px;
+}
+
+/* explore.html's main's Flat Example's Button */
+#FlatImageExamplelinesButtonPrimary > a {
+   background-color: #352a24;
+   border: 20px solid #352a24;
+   position: absolute;
+   text-align: left;
+   font-family: Arial, Helvetica, sans-serif;
+   font-weight: bold;
+   font-size: medium;
+   text-decoration: none;
+   color: #8b573a;
+   font-size: medium;
+   position: absolute;
+   margin-left: 1187px;
+   margin-top: 243px;
+}
+
+/* explore.html's main's Fashion Grey Square */
+.FashionGreySquarePrimary {
+   background-color: #808080;
+   width: 877px;
+   height: 200px;
+   position: absolute;
+   margin-left: 100px;
+   margin-top: 115px;
+}
+
+/* explore.html's main's Fashion Description */
+#FashionLongDescriptionPrimary {
+   list-style-type: none;
+   display: grid;
+   gap: 20px;
+   text-align: left;
+   font-family: Arial, Helvetica, sans-serif;
+   font-weight: bold;
+   color: #352a24;
+   font-size: medium;
+}
+
+/* explore.html's main's Painting Section */
+.PaintingSection {
+   background-color: #f2e8d5;
+   width: 1442px;
+   height: 624px;
+}
+
+/* explore.html's main's Painting Content */
+.PaintingContent {
+   text-align: center;
+   font-family: 'Times New Roman', Times, serif;
+   font-weight: bold;
+   color: #352a24;
+   font-size: xx-large;
+   position: absolute;
+   margin-top: 0px;
+   margin-left: 100px;
+}
+
+/* explore.html's main's Painting Flatter Example 1 (Image) */
+#FlatterImageExample1img {
+   width: 300px;
+   height: 500px;
+   position: absolute;
+   margin-top: 125px;
+   margin-left: 100px;
+}
+
+/* explore.html's main's Painting Description 1 */
+#PaintingDescription1 {
+   list-style-type: none;
+   display: grid;
+   gap: 20px;
+   text-align: left;
+   font-family: Arial, Helvetica, sans-serif;
+   font-weight: bold;
+   color: #352a24;
+   font-size: medium;
+   padding-left: 450px;
+   padding-top: 375px;
+}
+
+/* explore.html's main's Painting Description Button 1 */
+#PaintingDescriptionButton1 > a {
+   text-align: left;
+   font-family: Arial, Helvetica, sans-serif;
+   font-weight: bold;
+   font-size: medium;
+   text-decoration: none;
+   color: #352a24;
+   font-size: medium;
+   position: absolute;
+   margin-left: 450px;
+   margin-top: 25px;
+}
+
+/* explore.html's main's Painting Flatter Example 2 (Image) */
+#FlatterImageExample2img {
+   width: 300px;
+   height: 500px;
+   position: absolute;
+   margin-left: 800px;
+   margin-top: -438px;
+}
+
+/* explore.html's main's Painting Description 2 */
+#PaintingDescription2 {
+   list-style-type: none;
+   display: grid;
+   gap: 20px;
+   text-align: left;
+   font-family: Arial, Helvetica, sans-serif;
+   font-weight: bold;
+   color: #352a24;
+   position: absolute;
+   margin-left: 1110px;
+   margin-top: -186px;
+}
+
+/* explore.html's main's Painting Description Button 2 */
+#PaintingDescriptionButton2 > a {
+   text-align: left;
+   font-family: Arial, Helvetica, sans-serif;
+   font-weight: bold;
+   font-size: medium;
+   text-decoration: none;
+   color: #352a24;
+   font-size: medium;
+   position: absolute;
+   margin-left: 1150px;
+   margin-top: 30px;
+}
+
+
+/*  (blog.html) - cascade Section */
+
+
+/*  blog.html'main's Blog Section */
+.BlogSection {
+   background-color: #f2e8d5;
+   width: 1442px;
+   height: 2075px;
+}
+
+/*  blog.html's Blog Content */
+.BlogContent {
+   text-align: center;
+   font-family: 'Times New Roman', Times, serif;
+   font-weight: bold;
+   color: #606449;
+   font-size: xx-large;
+   position: absolute;
+   margin-top: 75px;
+   margin-left: 50px;
+}
+
+/* blog.html's header's Blog Links */
+#BlogLinks {
+   list-style-type: none;
+   display: flex;
+   gap: 163px;
+   text-align: center;
+   font-family: Arial, Helvetica, sans-serif;
+   font-weight: bold;
+   color: #8b573a;
+   font-size: large;
+   position: absolute;
+   margin-left: 11px;
+   margin-top: 135px;
+}
+#BlogLinks > li {
+   background-color: #352a24;
+   border: 20px solid #352a24;
+   width: 100px;
+}
+
+/* blog.html's main's Blog Example 1 (Image) */
+#BlogImageExample1img {
+   width: 400px;
+   height: 300px;
+   position: absolute;
+   margin-left: 105px;
+   margin-top: 250px;
+}
+
+/* blog.html's main's Blog Description 1 */
+#BlogDescription1 {
+   list-style-type: none;
+   display: grid;
+   gap: 20px;
+   text-align: left;
+   font-family: Arial, Helvetica, sans-serif;
+   font-weight: bold;
+   color: #352a24;
+   position: absolute;
+   margin-left: 65px;
+   margin-top: 575px;
+}
+
+/* blog.html's main's Blog Example 2 (Image) */
+#BlogImageExample2img {
+   width: 400px;
+   height: 300px;
+   position: absolute;
+   margin-left: 555px;
+   margin-top: 250px;
+}
+
+/* blog.html's main's Blog Description 2 */
+#BlogDescription2 {
+   list-style-type: none;
+   display: grid;
+   gap: 20px;
+   text-align: left;
+   font-family: Arial, Helvetica, sans-serif;
+   font-weight: bold;
+   color: #352a24;
+   position: absolute;
+   margin-left: 515px;
+   margin-top: 575px;
+}
+
+/* blog.html's main's Blog Example 3 (Image) */
+#BlogImageExample3img {
+   width: 400px;
+   height: 300px;
+   position: absolute;
+   margin-left: 1005px;
+   margin-top: 250px;
+}
+
+/* blog.html's main's Blog Description 3 */
+#BlogDescription3 {
+   list-style-type: none;
+   display: grid;
+   gap: 20px;
+   text-align: left;
+   font-family: Arial, Helvetica, sans-serif;
+   font-weight: bold;
+   color: #352a24;
+   position: absolute;
+   margin-left: 965px;
+   margin-top: 575px;
+}
+
+/* blog.html's main's Blog Example 4 (Image) */
+#BlogImageExample4img {
+   width: 400px;
+   height: 300px;
+   position: absolute;
+   margin-left: 105px;
+   margin-top: 750px;
+}
+
+/* blog.html's main's Blog Description 4 */
+#BlogDescription4 {
+   list-style-type: none;
+   display: grid;
+   gap: 20px;
+   text-align: left;
+   font-family: Arial, Helvetica, sans-serif;
+   font-weight: bold;
+   color: #352a24;
+   position: absolute;
+   margin-left: 65px;
+   margin-top: 1075px;
+}
+
+/* blog.html's main's Blog Example 5 (Image) */
+#BlogImageExample5img {
+   width: 400px;
+   height: 300px;
+   position: absolute;
+   margin-left: 555px;
+   margin-top: 750px;
+}
+
+/* blog.html's main's Blog Description 5 */
+#BlogDescription5 {
+   list-style-type: none;
+   display: grid;
+   gap: 20px;
+   text-align: left;
+   font-family: Arial, Helvetica, sans-serif;
+   font-weight: bold;
+   color: #352a24;
+   position: absolute;
+   margin-left: 515px;
+   margin-top: 1075px;
+}
+
+/* blog.html's main's Blog Example 6 (Image) */
+#BlogImageExample6img {
+   width: 400px;
+   height: 300px;
+   position: absolute;
+   margin-left: 1005px;
+   margin-top: 750px;
+}
+
+/* blog.html's main's Blog Description 6 */
+#BlogDescription6 {
+   list-style-type: none;
+   display: grid;
+   gap: 20px;
+   text-align: left;
+   font-family: Arial, Helvetica, sans-serif;
+   font-weight: bold;
+   color: #352a24;
+   position: absolute;
+   margin-left: 965px;
+   margin-top: 1075px;
+}
+
+/* blog.html's main's Blog Example 7 (Image) */
+#BlogImageExample7img {
+   width: 400px;
+   height: 300px;
+   position: absolute;
+   margin-left: 105px;
+   margin-top: 1250px;
+}
+
+/* blog.html's main's Blog Description 7 */
+#BlogDescription7 {
+   list-style-type: none;
+   display: grid;
+   gap: 20px;
+   text-align: left;
+   font-family: Arial, Helvetica, sans-serif;
+   font-weight: bold;
+   color: #352a24;
+   position: absolute;
+   margin-left: 65px;
+   margin-top: 1575px;
+}
+
+/* blog.html's main's Blog Example 8 (Image) */
+#BlogImageExample8img {
+   width: 400px;
+   height: 300px;
+   position: absolute;
+   margin-left: 555px;
+   margin-top: 1250px;
+}
+
+/* blog.html's main's Blog Description 8 */
+#BlogDescription8 {
+   list-style-type: none;
+   display: grid;
+   gap: 20px;
+   text-align: left;
+   font-family: Arial, Helvetica, sans-serif;
+   font-weight: bold;
+   color: #352a24;
+   position: absolute;
+   margin-left: 515px;
+   margin-top: 1575px;
+}
+
+/* blog.html's main's Blog Example 9 (Image) */
+#BlogImageExample9img {
+   width: 400px;
+   height: 300px;
+   position: absolute;
+   margin-left: 1005px;
+   margin-top: 1250px;
+}
+
+/* blog.html's main's Blog Description 9 */
+#BlogDescription9 {
+   list-style-type: none;
+   display: grid;
+   gap: 20px;
+   text-align: left;
+   font-family: Arial, Helvetica, sans-serif;
+   font-weight: bold;
+   color: #352a24;
+   position: absolute;
+   margin-left: 965px;
+   margin-top: 1575px;
+}
+
+/* blog.html's main's Blog Example 10 (Image) */
+#BlogImageExample10img {
+   width: 400px;
+   height: 300px;
+   position: absolute;
+   margin-left: 105px;
+   margin-top: 1750px;
+}
+
+/* blog.html's main's Blog Description 10 */
+#BlogDescription10 {
+   list-style-type: none;
+   display: grid;
+   gap: 20px;
+   text-align: left;
+   font-family: Arial, Helvetica, sans-serif;
+   font-weight: bold;
+   color: #352a24;
+   position: absolute;
+   margin-left: 65px;
+   margin-top: 2075px;
+}
+
+/* blog.html's main's Blog Example 11 (Image) */
+#BlogImageExample11img {
+   width: 400px;
+   height: 300px;
+   position: absolute;
+   margin-left: 555px;
+   margin-top: 1750px;
+}
+
+/* blog.html's main's Blog Description 11 */
+#BlogDescription11 {
+   list-style-type: none;
+   display: grid;
+   gap: 20px;
+   text-align: left;
+   font-family: Arial, Helvetica, sans-serif;
+   font-weight: bold;
+   color: #352a24;
+   position: absolute;
+   margin-left: 515px;
+   margin-top: 2075px;
+}
+
+/* blog.html's main's Blog Example 12 (Image) */
+#BlogImageExample12img {
+   width: 400px;
+   height: 300px;
+   position: absolute;
+   margin-left: 1005px;
+   margin-top: 1750px;
+}
+
+/* blog.html's main's Blog Description 12 */
+#BlogDescription12 {
+   list-style-type: none;
+   display: grid;
+   gap: 20px;
+   text-align: left;
+   font-family: Arial, Helvetica, sans-serif;
+   font-weight: bold;
+   color: #352a24;
+   position: absolute;
+   margin-left: 965px;
+   margin-top: 2075px;
+}
+
+/* explore.html's footer's Section */
+/* fashion.html (Secondary)'s footer's Section */
+#footerCascadeSecondary {
+   background-color: #f2e8d5;
+   width: 1442px;
+   height: 423px;
+}
+
+/* explore.html's footer's Description */
+/* fashion.html (Secondary)'s footer's Description */
+.footerUnderlineSecondary {
+   list-style-type: none;
+   display: grid;
+   gap: 25px;
+   text-align: right;
+   font-family: Arial, Helvetica, sans-serif;
+   font-weight: bold;
+   color: #352a24;
+   font-size: medium;
+   position: absolute;
+   margin-left: 44px;
+   margin-top: 200px;
+}
+
+/* explore.html's footer's Links */
+/* fashion.html (Secondary)'s footer's Links */
+#footerLinksSecondary {
+   list-style-type: none;
+   display: flex;
+   gap: 180px;
+   text-align: center;
+   font-family: Arial, Helvetica, sans-serif;
+   font-weight: bold;
+   font-size: large;
+   position: absolute;
+   margin-left: 685px;
+   margin-top: 250px;
+}
+/* explore.html's footer's Links (nav) */
+/* fashion.html (Secondary)'s footer's Links (nav) */
+#footerLinksSecondary > li > a {
+   text-decoration: none;
+   color: #352a24;
+}
+
+/* explore.html's footer's Copyright */
+/* fashion.html (Secondary)'s footer's Copyright */
+.EclecticCopyrightSecondary {
+   text-align: center;
+   font-family: Arial, Helvetica, sans-serif;
+   font-weight: bold;
+   color: #352a24;
+   font-size: medium;
+   position: absolute;
+   margin-top: 400px;
+   margin-left: 50px;
+}
+
+
+/* community.html - cascade Section */
+
+
+/* community.html's heroimg's Community Content */
+.CommunityContent {
+   text-align: center;
+   font-family: 'Times New Roman', Times, serif;
+   font-weight: bold;
+   color: #606449;
+   font-size: xx-large;
+   position: absolute;
+   margin-top: -75px;
+   margin-left: 50px;
+}
+
+/* community.html's main's Clubs and Orgs Section */
+.ClubsandOrgsSection {
+   background-color: #f2e8d5;
+   width: 1442px;
+   height: 950px;
+}
+
+/* community.html's main's Clubs and Orgs Content */
+.ClubsandOrgsContent {
+   text-align: center;
+   font-family: 'Times New Roman', Times, serif;
+   font-weight: bold;
+   color: #352a24;
+   font-size: xx-large;
+   position: absolute;
+   margin-top: 75px;
+   margin-left: 100px;
+}
+
+/* community.html's main's Campus Galleries Section */
+.CampusGalleriesSection {
+   background-color: #f2e8d5;
+   width: 1442px;
+   height: 950px;
+}
+
+/* community.html's main's Campus Galleries Content */
+.CampusGalleriesContent {
+   text-align: center;
+   font-family: 'Times New Roman', Times, serif;
+   font-weight: bold;
+   color: #352a24;
+   font-size: x-large;
+   position: absolute;
+   margin-top: -350px;
+   margin-left: 100px;
+}
+
+/* community.html's main's Campus Example 1 (Image) */
+#CampusGalleriesExample1img {
+   width: 300px;
+   height: 250px;
+   position: absolute;
+   margin-left: 95px;
+   margin-top: 0px;
+}
+
+/* community.html's main's Campus Example 2 (Image) */
+#CampusGalleriesExample2img {
+   width: 300px;
+   height: 250px;
+   position: absolute;
+   margin-left: 625px;
+   margin-top: 0px;
+}
+
+/* community.html's main's Campus Example 3 (Image) */
+#CampusGalleriesExample3img {
+   width: 300px;
+   height: 250px;
+   position: absolute;
+   margin-left: 1025px;
+   margin-top: 0px;
+}
+
+/* community.html's main's Submit Section */
+.SubmitSection {
+   background-color: #f2e8d5;
+   width: 1442px;
+   height: 450px;
+}
+
+/* community.html's main's Submit Content */
+.SubmitContent {
+   text-align: center;
+   font-family: 'Times New Roman', Times, serif;
+   font-weight: bold;
+   color: #352a24;
+   font-size: xx-large;
+   position: absolute;
+   margin-top: -100px;
+   margin-left: 100px;
+}
+
+
+/* magazine.html - cascade Section */
+
+
+/* magazine.html's heroimg's Magazine Context */
+.MagazineContent {
+   text-align: center;
+   font-family: 'Times New Roman', Times, serif;
+   font-weight: bold;
+   color: #606449;
+   font-size: xx-large;
+   position: absolute;
+   margin-top: -75px;
+   margin-left: 50px;
+}
+
+/* magazine.html's main's Latest Issue Section */
+.LatestIssueSection {
+   background-color: #f2e8d5;
+   width: 1442px;
+   height: 950px;
+}
+
+/* magazine.html's main's Latest Issue Content */
+.LatestIssueContent {
+   text-align: center;
+   font-family: 'Times New Roman', Times, serif;
+   font-weight: bold;
+   color: #352a24;
+   font-size: xx-large;
+   position: absolute;
+   margin-top: 75px;
+   margin-left: 100px;
+}
+
+/* magazine.html's main's Latest Issue Example 1 (Image) */
+#LatestIssueImageExample1img {
+   width: 400px;
+   height: 350px;
+   position: absolute;
+   margin-left: 95px;
+   margin-top: 175px;
+}
+
+/* magazine.html's main's Latest Issue Example 2 (Image) */
+#LatestIssueImageExample2img {
+   width: 400px;
+   height: 350px;
+   position: absolute;
+   margin-left: 555px;
+   margin-top: 400px;
+}
+
+/* magazine.html's main's Latest Issue Example 3 (Image) */
+#LatestIssueImageExample3img {
+   width: 400px;
+   height: 350px;
+   position: absolute;
+   margin-left: 1015px;
+   margin-top: 85px;
+}
+
+/* magazine.html's main's Why Magazine? Section */
+.WhyMagazineSection {
+   background-color: #f2e8d5;
+   width: 1442px;
+   height: 450px;
+}
+
+/* magazine.html's main's Why Magazine? Content */
+.WhyMagazineContent {
+   text-align: center;
+   font-family: 'Times New Roman', Times, serif;
+   font-weight: bold;
+   color: #352a24;
+   font-size: xx-large;
+   position: absolute;
+   margin-top: 75px;
+   margin-left: 100px;
+}
+
+/* magazine.html's main's Left Slide Section (Shape) */
+.SubscribeSectionLeftSlide {
+   background-color: #f2e8d5;
+   width: 721px;
+   height: 450px;
+}
+/* magazine.html's main's Right Slide Section (Image) */
+#SubscribeSectionRightSlideimg {
+   width: 709px;
+   height: 450px;
+   opacity: 0.5;
+   margin-left: 721px;
+}
+
+
+/* joinus.html - cascade Section */
+
+
+/* joinus.html's heroimg's Join Us Content */
+.JoinUsContent {
+   text-align: center;
+   font-family: 'Times New Roman', Times, serif;
+   font-weight: bold;
+   color: #606449;
+   font-size: xx-large;
+   position: absolute;
+   margin-top: -75px;
+   margin-left: 50px;
+}
+
+/* joinus.html's main's Section (Shape) */
+.JoinUsSection {
+   background-color: #f2e8d5;
+   width: 1442px;
+   height: 950px;
+}
+
+
+/*  fashion.html (Secondary) - cascade Section */
+
+
+/*  fashion.html (Secondary)'s main's Section */
+.FashionSectionSecondary {
+   background-color: #f2e8d5;
+   width: 1442px;
+   height: 2170px;
+}
+
+/* fashion.html (Secondary)'s main's Fashion's Back to Blog Button */
+#BacktoBlogButton {
+   text-align: center;
+   font-family: Arial, Helvetica, sans-serif;
+   font-weight: bold;
+   text-decoration: none;
+   color: #8b573a;
+   font-size: large;
+   position: absolute;
+   margin-left: 50px;
+   margin-top: 75px;
+}
+
+/* fashion.html (Secondary)'s main's Content */
+.FashionContentSecondary {
+   text-align: center;
+   font-family: 'Times New Roman', Times, serif;
+   font-weight: bold;
+   color: #606449;
+   font-size: xx-large;
+   position: absolute;
+   margin-left: 50px;
+   margin-top: 175px;
+}
+
+/* fashion.html (Secondary)'s main's Links */
+#FashionLinksSecondary {
+   list-style-type: none;
+   display: flex;
+   gap: 163px;
+   text-align: center;
+   font-family: Arial, Helvetica, sans-serif;
+   font-weight: bold;
+   color: #8b573a;
+   font-size: large;
+   position: absolute;
+   margin-left: 11px;
+   margin-top: 235px;
+}
+#FashionLinksSecondary > li {
+   background-color: #352a24;
+   border: 20px solid #352a24;
+   width: 100px;
+}
+
+/* fashion.html (Secondary)'s main's Example 1 (Image) */
+#FashionExample1imgSecondary {
+   width: 400px;
+   height: 300px;
+   position: absolute;
+   margin-left: 105px;
+   margin-top: 350px;
+}
+
+/* fashion.html (Secondary)'s main's Fashion Description 1 */
+#FashionDescription1Secondary {
+   list-style-type: none;
+   display: grid;
+   gap: 20px;
+   text-align: left;
+   font-family: Arial, Helvetica, sans-serif;
+   font-weight: bold;
+   color: #352a24;
+   position: absolute;
+   margin-left: 65px;
+   margin-top: 670px;
+}
+
+/* fashion.html (Secondary)'s main's Example 2 (Image) */
+#FashionExample2imgSecondary {
+   width: 400px;
+   height: 300px;
+   position: absolute;
+   margin-left: 555px;
+   margin-top: 350px;
+}
+
+/* fashion.html (Secondary)'s main's Fashion Description 2 */
+#FashionDescription2Secondary {
+   list-style-type: none;
+   display: grid;
+   gap: 20px;
+   text-align: left;
+   font-family: Arial, Helvetica, sans-serif;
+   font-weight: bold;
+   color: #352a24;
+   position: absolute;
+   margin-left: 515px;
+   margin-top: 670px;
+}
+
+/* fashion.html (Secondary)'s main's Example 3 (Image) */
+#FashionExample3imgSecondary {
+   width: 400px;
+   height: 300px;
+   position: absolute;
+   margin-left: 1005px;
+   margin-top: 350px;
+}
+
+/* fashion.html (Secondary)'s main's Fashion Description 3 */
+#FashionDescription3Secondary {
+   list-style-type: none;
+   display: grid;
+   gap: 20px;
+   text-align: left;
+   font-family: Arial, Helvetica, sans-serif;
+   font-weight: bold;
+   color: #352a24;
+   position: absolute;
+   margin-left: 965px;
+   margin-top: 670px;
+}
+
+/* fashion.html (Secondary)'s main's Example 4 (Image) */
+#FashionExample4imgSecondary {
+   width: 400px;
+   height: 300px;
+   position: absolute;
+   margin-left: 105px;
+   margin-top: 850px;
+}
+
+/* fashion.html (Secondary)'s main's Fashion Description 4 */
+#FashionDescription4Secondary {
+   list-style-type: none;
+   display: grid;
+   gap: 20px;
+   text-align: left;
+   font-family: Arial, Helvetica, sans-serif;
+   font-weight: bold;
+   color: #352a24;
+   position: absolute;
+   margin-left: 65px;
+   margin-top: 1170px;
+}
+
+/* fashion.html (Secondary)'s main's Example 5 (Image) */
+#FashionExample5imgSecondary {
+   width: 400px;
+   height: 300px;
+   position: absolute;
+   margin-left: 555px;
+   margin-top: 850px;
+}
+
+/* fashion.html (Secondary)'s main's Fashion Description 5 */
+#FashionDescription5Secondary {
+   list-style-type: none;
+   display: grid;
+   gap: 20px;
+   text-align: left;
+   font-family: Arial, Helvetica, sans-serif;
+   font-weight: bold;
+   color: #352a24;
+   position: absolute;
+   margin-left: 515px;
+   margin-top: 1170px;
+}
+
+/* fashion.html (Secondary)'s main's Example 6 (Image) */
+#FashionExample6imgSecondary {
+   width: 400px;
+   height: 300px;
+   position: absolute;
+   margin-left: 1005px;
+   margin-top: 850px;
+}
+
+/* fashion.html (Secondary)'s main's Fashion Description 6 */
+#FashionDescription6Secondary {
+   list-style-type: none;
+   display: grid;
+   gap: 20px;
+   text-align: left;
+   font-family: Arial, Helvetica, sans-serif;
+   font-weight: bold;
+   color: #352a24;
+   position: absolute;
+   margin-left: 965px;
+   margin-top: 1170px;
+}
+
+/* fashion.html (Secondary)'s main's Example 7 (Image) */
+#FashionExample7imgSecondary {
+   width: 400px;
+   height: 300px;
+   position: absolute;
+   margin-left: 105px;
+   margin-top: 1350px;
+}
+
+/* fashion.html (Secondary)'s main's Fashion Description 7 */
+#FashionDescription7Secondary {
+   list-style-type: none;
+   display: grid;
+   gap: 20px;
+   text-align: left;
+   font-family: Arial, Helvetica, sans-serif;
+   font-weight: bold;
+   color: #352a24;
+   position: absolute;
+   margin-left: 65px;
+   margin-top: 1670px;
+}
+
+/* fashion.html (Secondary)'s main's Example 8 (Image) */
+#FashionExample8imgSecondary {
+   width: 400px;
+   height: 300px;
+   position: absolute;
+   margin-left: 555px;
+   margin-top: 1350px;
+}
+
+/* fashion.html (Secondary)'s main's Fashion Description Underlines 8 */
+#FashionDescription8Secondary {
+   list-style-type: none;
+   display: grid;
+   gap: 20px;
+   text-align: left;
+   font-family: Arial, Helvetica, sans-serif;
+   font-weight: bold;
+   color: #352a24;
+   position: absolute;
+   margin-left: 515px;
+   margin-top: 1670px;
+}
+
+/* fashion.html (Secondary)'s main's Example 9 (Image) */
+#FashionExample9imgSecondary {
+   width: 400px;
+   height: 300px;
+   position: absolute;
+   margin-left: 1005px;
+   margin-top: 1350px;
+}
+
+/* fashion.html (Secondary)'s main's Fashion Description 9 */
+#FashionDescription9Secondary {
+   list-style-type: none;
+   display: grid;
+   gap: 20px;
+   text-align: left;
+   font-family: Arial, Helvetica, sans-serif;
+   font-weight: bold;
+   color: #352a24;
+   position: absolute;
+   margin-left: 965px;
+   margin-top: 1670px;
+}
+
+/* fashion.html (Secondary)'s main's Example 10 (Image) */
+#FashionExample10imgSecondary {
+   width: 400px;
+   height: 300px;
+   position: absolute;
+   margin-left: 105px;
+   margin-top: 1850px;
+}
+
+/* fashion.html (Secondary)'s main's Fashion Description 10 */
+#FashionDescription10Secondary {
+   list-style-type: none;
+   display: grid;
+   gap: 20px;
+   text-align: left;
+   font-family: Arial, Helvetica, sans-serif;
+   font-weight: bold;
+   color: #352a24;
+   position: absolute;
+   margin-left: 65px;
+   margin-top: 2170px;
+}
+
+/* fashion.html (Secondary)'s main's Example 11 (Image) */
+#FashionExample11imgSecondary {
+   width: 400px;
+   height: 300px;
+   position: absolute;
+   margin-left: 555px;
+   margin-top: 1850px;
+}
+
+/* fashion.html (Secondary)'s main's Fashion Description 11 */
+#FashionDescription11Secondary {
+   list-style-type: none;
+   display: grid;
+   gap: 20px;
+   text-align: left;
+   font-family: Arial, Helvetica, sans-serif;
+   font-weight: bold;
+   color: #352a24;
+   position: absolute;
+   margin-left: 515px;
+   margin-top: 2170px;
+}
+
+/* fashion.html (Secondary)'s main's Example 12 (Image) */
+#FashionExample12imgSecondary {
+   width: 400px;
+   height: 300px;
+   position: absolute;
+   margin-left: 1005px;
+   margin-top: 1850px;
+}
+
+/* fashion.html (Secondary)'s main's Fashion Description Underlines 12 */
+#FashionDescription12Secondary {
+   list-style-type: none;
+   display: grid;
+   gap: 20px;
+   text-align: left;
+   font-family: Arial, Helvetica, sans-serif;
+   font-weight: bold;
+   color: #352a24;
+   position: absolute;
+   margin-left: 965px;
+   margin-top: 2170px;
+}
